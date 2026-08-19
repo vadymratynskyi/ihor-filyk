@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ігор Філик — акварель</title>
+<meta name="description" content="Акварелі Ігоря Філика: Рівне, Кременець, Львів, пленери. Галерея, про автора, контакти.">
+<meta name="author" content="Ігор Філик">
+
+<!-- Чернетка. Поки художник не погодив сайт, ховаємо його від пошукових
+     систем: за посиланням сторінка відкривається, а в Google не потрапляє.
+     Коли все узгодите — просто видаліть наступний рядок. -->
+<meta name="robots" content="noindex, nofollow">
+
+<!-- Соцмережі: як сайт виглядає, коли посилання надсилають у месенджері -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ігор Філик — акварель">
+<meta property="og:description" content="Акварелі Ігоря Філика: Рівне, Кременець, Львів, пленери.">
+<meta property="og:locale" content="uk_UA">
+<!-- Коли сайт стане на домен, вкажіть тут повну адресу картинки-прев'ю:
+<meta property="og:image" content="https://ваш-домен/images/works/vulytsiamy-rivnoho.jpg"> -->
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F3F1EA'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' fill='%232C5C7E' text-anchor='middle'%3E%D0%A4%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@200..600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body id="top">
+
+<!-- ================= Верхня панель ================= -->
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span data-i18n="hero.name1">Ігор</span> <em data-i18n="hero.name2">Філик</em>
+  </a>
+
+  <nav class="topnav">
+    <div class="nav-links">
+      <a href="#works"   data-i18n="nav.works">Роботи</a>
+      <a href="#about"   data-i18n="nav.about">Про автора</a>
+      <a href="#contact" data-i18n="nav.contact">Контакти</a>
+    </div>
+    <div class="lang" role="group">
+      <button type="button" data-lang="uk" aria-pressed="true">UA</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ================= Перший екран ================= -->
+  <section class="hero shell">
+    <span class="hero-rail" data-i18n="hero.rail">Кременець · Україна</span>
+
+    <div class="hero-grid">
+      <div class="hero-text stagger">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Акварель</p>
+
+        <h1 class="display hero-name">
+          <span data-i18n="hero.name1">Ігор</span>
+          <span class="n2" data-i18n="hero.name2">Філик</span>
+        </h1>
+
+        <p class="lead" data-i18n="hero.lead">Художник.</p>
+
+        <a class="hero-cta" href="#works">
+          <span data-i18n="hero.cta">Дивитися роботи</span><i>↓</i>
+        </a>
+      </div>
+
+      <figure class="hero-figure">
+        <div class="frame"><div id="heroMedia"></div></div>
+        <figcaption data-i18n="hero.caption"></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= Роботи ================= -->
+  <section class="section shell" id="works">
+    <div class="section-head">
+      <span class="section-num" data-i18n="works.index">01</span>
+      <div>
+        <h2 class="display section-title" data-i18n="works.title">Роботи</h2>
+        <p class="section-sub" data-i18n="works.subtitle"></p>
+        <p class="gallery-hint" data-i18n="works.hint"></p>
+      </div>
+    </div>
+
+    <div class="filters" id="filters"></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- ================= Про автора ================= -->
+  <section class="section shell" id="about">
+    <div class="section-head">
+      <span class="section-num" data-i18n="about.index">02</span>
+      <h2 class="display section-title" data-i18n="about.title">Про автора</h2>
+    </div>
+
+    <div class="about-grid">
+      <figure class="about-portrait reveal">
+        <div class="frame"><div id="portraitMedia"></div></div>
+        <figcaption data-i18n="about.portraitCaption"></figcaption>
+      </figure>
+
+      <div class="about-body reveal">
+        <p data-i18n="about.p1"></p>
+        <p data-i18n="about.p2"></p>
+        <p data-i18n="about.p3"></p>
+
+        <blockquote class="about-quote" data-i18n="about.quote"></blockquote>
+
+        <div class="facts">
+          <h3 data-i18n="about.factsTitle">Коротко</h3>
+          <dl>
+            <div class="fact">
+              <dt data-i18n="about.fact1Label"></dt>
+              <dd data-i18n="about.fact1Value"></dd>
+            </div>
+            <div class="fact">
+              <dt data-i18n="about.fact2Label"></dt>
+              <dd data-i18n="about.fact2Value"></dd>
+            </div>
+            <div class="fact">
+              <dt data-i18n="about.fact3Label"></dt>
+              <dd data-i18n="about.fact3Value"></dd>
+            </div>
+            <div class="fact">
+              <dt data-i18n="about.fact4Label"></dt>
+              <dd data-i18n="about.fact4Value"></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Контакти ================= -->
+  <section class="section shell" id="contact">
+    <div class="section-head">
+      <span class="section-num" data-i18n="contact.index">03</span>
+      <h2 class="display section-title" data-i18n="contact.title">Контакти</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="lead" data-i18n="contact.lead"></p>
+        <p class="contact-note" data-i18n="contact.note"></p>
+      </div>
+
+      <dl class="contact-list reveal">
+        <div class="contact-row">
+          <dt data-i18n="contact.phoneLabel">Телефон</dt>
+          <dd id="cPhone"></dd>
+        </div>
+        <div class="contact-row">
+          <dt data-i18n="contact.emailLabel">Пошта</dt>
+          <dd id="cEmail"></dd>
+        </div>
+        <div class="contact-row">
+          <dt data-i18n="contact.socialLabel">Facebook</dt>
+          <dd id="cSocial"></dd>
+        </div>
+        <div class="contact-row">
+          <dt data-i18n="contact.locationLabel">Майстерня</dt>
+          <dd style="font-size: clamp(1rem, 1.4vw, 1.25rem); font-family: var(--font-body); color: var(--ink-soft)"
+              data-i18n="contact.locationValue"></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span><span data-i18n="footer.name">Ігор Філик</span> · <span id="year"></span></span>
+  <span data-i18n="footer.rights"></span>
+  <a class="to-top" href="#top" data-i18n="footer.top">Догори</a>
+</footer>
+
+<!-- ================= Перегляд роботи на весь екран ================= -->
+<div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-bar">
+    <span class="lb-count" id="lbCount"></span>
+    <button type="button" class="lb-close">
+      <span data-i18n="ui.close">Закрити</span><span aria-hidden="true">✕</span>
+    </button>
+  </div>
+
+  <div class="lb-stage" id="lbStage">
+    <button type="button" class="lb-arrow lb-prev" data-i18n-aria="ui.prev" aria-label="Попередня робота">←</button>
+    <button type="button" class="lb-arrow lb-next" data-i18n-aria="ui.next" aria-label="Наступна робота">→</button>
+  </div>
+
+  <div class="lb-info">
+    <h2 class="lb-title" id="lbTitle"></h2>
+    <p class="lb-meta" id="lbMeta"></p>
+    <a class="lb-ask" id="lbAsk" href="#"></a>
+    <p class="lb-desc" id="lbDesc" hidden></p>
+  </div>
+</div>
+
+<!-- Дані сайту. Саме ці два файли ви й редагуєте. -->
+<script src="data/content.js"></script>
+<script src="data/works.js"></script>
+<script src="assets/js/app.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+</body>
+</html>
